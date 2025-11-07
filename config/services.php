@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'betterdoctor' => [
+        'base_url' => env('BETTER_DOCTOR_BASE_URL', 'https://api.betterdoctor.com/2016-03-01/'),
+        'api_key' => env('BETTER_DOCTOR_API_KEY'),
+    ],
+
 ];
